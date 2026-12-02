@@ -2,4 +2,6 @@
 
 AMAYEN BOUSSIOM Thierry Martin — 25I2177
 
-Factory, Abstract Factory, Singleton et Builder : exemple du cours et variante pour chaque patron. Les variantes Abstract Factory, Singleton et Builder sont proposées.
+Factory, Abstract Factory, Singleton et Builder : exemple du cours et variante proposée.
+
+Factory : dans chaque dossier exemple, exécuter `javac -d out src/*.java` puis `java -cp out Client`. Pour les autres patrons, suivre leur README.
